@@ -1,0 +1,16 @@
+PANDUAN SINGKAT BUILD APK DARI HP
+
+1. Masuk GitHub melalui browser.
+2. Buat repository baru dan pilih Private.
+3. Upload semua isi folder proyek ini ke root repository. Pastikan folder .github/workflows ikut terunggah.
+4. Buka tab Actions.
+5. Pilih Build NEXUS Android APK > Run workflow.
+6. Tunggu sampai proses selesai (status hijau).
+7. Buka hasil workflow dan unduh artifact nexus-ai-company-debug-apk.
+8. Ekstrak ZIP artifact, lalu pasang app-debug.apk.
+
+Catatan:
+- Butuh internet hanya untuk proses build dan unduh APK.
+- Setelah terpasang, fitur lokal bisa digunakan tanpa internet.
+- Mesin AI saat ini berbasis aturan/template, bukan LLM generatif offline.
+- Hosting gratis tidak dijamin hidup 24 jam.

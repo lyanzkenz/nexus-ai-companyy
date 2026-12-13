@@ -1,0 +1,17 @@
+{
+  "name": "nexus-ai-company-apk",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Offline-first Android shell for NEXUS AI COMPANY",
+  "scripts": {
+    "android:add": "cap add android",
+    "android:sync": "cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.0.0",
+    "@capacitor/core": "^7.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7.0.0"
+  }
+}

@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#080d18"><meta name="description" content="NEXUS AI COMPANY - offline-first AI employee workspace">
+  <link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="styles.css">
+  <title>NEXUS AI COMPANY</title>
+</head>
+<body>
+  <header class="topbar"><div class="brand"><div class="logo">N</div><div><b>NEXUS</b><small>AI COMPANY</small></div></div><div class="status"><i id="netDot"></i><span id="netText">Offline-ready</span></div></header>
+  <main>
+    <section class="hero"><p class="eyebrow">YOUR PERSONAL AI WORKSPACE</p><h1>Bangun perusahaan<br><span>bersama tim AI.</span></h1><p class="sub">Kelola karyawan virtual, susun tugas, dan simpan pekerjaan langsung di perangkat.</p><div class="hero-actions"><button id="newTaskBtn" class="primary">＋ Buat tugas</button><button id="exportBtn" class="secondary">Ekspor data</button></div></section>
+    <section class="stats"><article><small>KARYAWAN</small><strong id="employeeCount">8</strong></article><article><small>TUGAS TERSIMPAN</small><strong id="taskCount">0</strong></article><article><small>MODE</small><strong class="mode">LOKAL</strong></article></section>
+    <section class="section-head"><div><p class="eyebrow">YOUR DEPARTMENTS</p><h2>Tim karyawan</h2></div><span class="tag">8 EMPLOYEE</span></section>
+    <section id="employees" class="employees"></section>
+    <section class="section-head task-head"><div><p class="eyebrow">WORKSPACE</p><h2>Daftar tugas</h2></div><button id="clearDone" class="text-btn">Hapus selesai</button></section>
+    <section id="tasks" class="tasks"><div class="empty">Belum ada tugas. Buat tugas pertama untuk memulai.</div></section>
+    <section class="notice"><b>Mesin lokal aktif</b><p>Versi ini menyimpan data dan menjalankan alur kerja sederhana di HP. Ini belum menjalankan model bahasa besar (LLM) secara offline. Fitur AI generatif penuh memerlukan model lokal tambahan yang ukurannya besar.</p></section>
+  </main>
+  <nav class="bottom-nav"><a class="active" href="#top">⌂<small>Beranda</small></a><a href="#employees">♙<small>Karyawan</small></a><a href="#tasks">▤<small>Tugas</small></a></nav>
+  <dialog id="taskDialog"><form method="dialog" id="taskForm"><div class="dialog-top"><div><p class="eyebrow">NEW WORKFLOW</p><h2>Buat tugas baru</h2></div><button class="close" value="cancel" aria-label="Tutup">×</button></div><label for="taskTitle">Nama tugas</label><input id="taskTitle" maxlength="120" placeholder="Contoh: Riset ide bisnis digital" required><label for="taskDesc">Detail tugas</label><textarea id="taskDesc" rows="4" maxlength="1000" placeholder="Jelaskan hasil yang kamu butuhkan..."></textarea><label for="assignee">Karyawan</label><select id="assignee"></select><button class="primary full" value="default">Jalankan tugas lokal</button><p class="hint">Hasil dibuat oleh mesin aturan lokal, bukan LLM generatif.</p></form></dialog>
+  <script src="app.js"></script>
+</body></html>
